@@ -4,8 +4,8 @@
 ![code-style](https://img.shields.io/badge/code%20style-black-black)
 [![pydocstyle](https://img.shields.io/badge/pydocstyle-enabled-edea1c)](http://www.pydocstyle.org/en/stable/)
 
-This repository contains the data generation framework used in the publication "A Generalizable Design-to-Manufacturing Approach
-for Automated Timber Wall Construction" in the ICECCME 2025 submission.
+This repository contains the data generation framework used in the publication [A Generalizable Design-to-Manufacturing Approach
+for Automated Timber Wall Construction](https://ieeexplore.ieee.org/document/11277608) at the ICECCME 2025 conference.
 
 
 ## Prerequisites
@@ -48,3 +48,18 @@ Generating a dataset is achieved using the prepared python script `generate_data
 It is a wrapper for the `generate_model.py` script and enables invocation from a headless server, without the Blender UI.  
 Possible errors during model creation, for example due to illegal random coordinates, are handled via a retry mechanism.  
 Please pay attention to global variables within the scripts first!
+
+
+## BibTex
+```
+@INPROCEEDINGS{11277608,
+  author={Schulz, Daniel and Böhm, Stefan Andreas and Riß, Fabian},
+  booktitle={2025 5th International Conference on Electrical, Computer, Communications and Mechatronics Engineering (ICECCME)}, 
+  title={A Generalizable Design-to-Manufacturing Approach for Automated Timber Wall Construction}, 
+  year={2025},
+  volume={},
+  number={},
+  pages={1-6},
+  keywords={Point cloud compression;Three-dimensional displays;Semantic segmentation;Production;Machining;Graph neural networks;Reliability;Robots;Sorting;Synthetic data;Design-to-Manufacturing;Machining Feature Analysis;Graph Neural Networks;Wood Construction},
+  doi={10.1109/ICECCME64568.2025.11277608}}
+```
